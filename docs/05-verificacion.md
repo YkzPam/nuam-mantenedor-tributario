@@ -2,13 +2,13 @@
 
 ## 5.1 Integridad de los archivos
 
-El paquete entregado en DreamShaper es `NUAM_Unidad_3_Implementacion_v1.2.zip`. Su huella SHA-256 está en el Anexo B del documento de asesoría, porque no puede incluirse dentro del mismo ZIP. `MANIFIESTO_SHA256.json` registra el tamaño y la huella de cada archivo del paquete e indica los que cambiaron o se agregaron respecto de la versión 1.1.1. En PowerShell, la huella de un archivo se obtiene con:
+El paquete entregado en DreamShaper en la Unidad 3 es `NUAM_Unidad_3_Implementacion_v1.3.zip`. Su huella SHA-256 está en el Anexo B del documento de asesoría, porque no puede incluirse dentro del mismo ZIP. `MANIFIESTO_SHA256.json` registra el tamaño y la huella de cada archivo del paquete e indica los que cambiaron o se agregaron respecto de la versión 1.2.4. En PowerShell, la huella de un archivo se obtiene con:
 
 ```powershell
 Get-FileHash .\app.py -Algorithm SHA256
 ```
 
-El ZIP contiene los mismos archivos del repositorio, salvo los dos documentos `.docx` de `docs/`, que se entregan por separado en DreamShaper.
+El ZIP contiene los archivos del repositorio en el commit `1a23366` (20 de noviembre de 2026), salvo los dos documentos `.docx` de la Unidad 3, que se entregaron por separado en DreamShaper. La documentación agregada después para la Unidad 4 (`docs/08-plan-de-mantencion.md`, `docs/09-rubrica-unidad4.md`, el documento final, la presentación, `evidencias/plan_consulta_20261205` y las actualizaciones de `README.md`, `CHANGELOG.md`, `evidencias/LEEME.md` y esta sección) no forma parte del paquete ni del manifiesto, y no modifica el código.
 
 ## 5.2 Pruebas
 

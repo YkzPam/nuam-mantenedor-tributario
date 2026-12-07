@@ -1,0 +1,38 @@
+{
+ "sqlite": "3.53.1",
+ "filas": 100000,
+ "coincidencias": 265,
+ "con_indices": {
+  "pagina": {
+   "plan": [
+    "SEARCH b USING INTEGER PRIMARY KEY (rowid=?)",
+    "SEARCH c USING INDEX ix_calificacion_busqueda (corredor_id=? AND activo=? AND periodo=? AND mercado=?)"
+   ],
+   "mediana_ms": 0.074
+  },
+  "conteo": {
+   "plan": [
+    "SEARCH c USING COVERING INDEX ix_calificacion_busqueda (corredor_id=? AND activo=? AND periodo=? AND mercado=?)"
+   ],
+   "mediana_ms": 0.01
+  }
+ },
+ "plan_llave": [
+  "SEARCH calificacion USING INDEX uq_calificacion_provisional (corredor_id=? AND mercado=? AND periodo=? AND instrumento=? AND calificacion=?)"
+ ],
+ "sin_indices": {
+  "pagina": {
+   "plan": [
+    "SEARCH b USING INTEGER PRIMARY KEY (rowid=?)",
+    "SCAN c"
+   ],
+   "mediana_ms": 1.041
+  },
+  "conteo": {
+   "plan": [
+    "SCAN c"
+   ],
+   "mediana_ms": 4.909
+  }
+ }
+}

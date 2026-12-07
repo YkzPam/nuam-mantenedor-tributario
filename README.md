@@ -1,8 +1,10 @@
-# Mantenedor de calificaciones tributarias NUAM
+# MCT: mantenedor de calificaciones tributarias NUAM
 
 Proyecto Integrado (TIHI43) de Ingeniería en Ciberseguridad, INACAP. Grupo 4: Benjamín Concha, María Jesús Erices y Pablo Doussang. Docente: José Luis Martínez Opazo.
 
-El prototipo de la Unidad 3 es una aplicación web local en Flask para consultar, crear, modificar y desactivar calificaciones tributarias por corredor, cargar archivos CSV con prevalidación, convertir montos a factores con una regla provisional (DEMO-1, que la interfaz identifica como CONV-1) y registrar cada operación en una bitácora encadenada con HMAC. Desde la versión 1.2 controla un catálogo de instrumentos (DEMO-2) y da prioridad a la información de la Bolsa sobre la del corredor (DEMO-3). SQLite guarda los datos operativos y TinyDB los reportes de carga.
+MCT es el prototipo construido en la Unidad 3: una aplicación web local en Flask para consultar, crear, modificar y desactivar calificaciones tributarias por corredor, cargar archivos CSV con prevalidación, convertir montos a factores con una regla provisional (DEMO-1, que la interfaz identifica como CONV-1) y registrar cada operación en una bitácora encadenada con HMAC. Desde la versión 1.2 controla un catálogo de instrumentos (DEMO-2) y da prioridad a la información de la Bolsa sobre la del corredor (DEMO-3). SQLite guarda los datos operativos y TinyDB los reportes de carga.
+
+En la Unidad 4 el proyecto se cierra sin cambios en el código: el prototipo presentado es la versión 1.3. Los entregables son el documento final, que incorpora el plan de mantención, y una presentación grabada por los tres integrantes que muestra el prototipo como producto con el nombre MCT (sección 6).
 
 > Prototipo académico que trabaja solo con datos de prueba creados por el equipo. No es un sistema de NUAM ni se conecta con sus servicios. La fórmula, la llave de negocio, los formatos de carga y las reglas DEMO-2 y DEMO-3 los definió el equipo y no están aprobados por NUAM. Desde la versión 1.3 la interfaz no muestra rótulos de demostración: los instrumentos usan códigos `INS-*`, los corredores `CORR-A` y `CORR-B`, y las reglas aparecen como regla de conversión, regla de catálogo y prioridad Bolsa.
 
@@ -55,20 +57,24 @@ Los resultados del 11 de noviembre de 2026 y su explicación están en [docs/03-
 | `ejemplos/` | Siete CSV de prueba: dos válidos, tres con errores, uno de Bolsa y uno rechazado por el catálogo |
 | `wsgi.py`, `requirements-servidor.txt`, `Dockerfile` | Ejecución opcional con Waitress, directa o en contenedor; la imagen se verificó el 13 de noviembre |
 | `preparar.cmd`, `iniciar.cmd`, `verificar.cmd` | Accesos para Windows |
-| `evidencias/` | Informes de las ejecuciones de las versiones 1.1 a 1.3 |
+| `evidencias/` | Informes de las ejecuciones de las versiones 1.1 a 1.3 y la medición del plan de consulta de la Unidad 4 |
 | `docs/` | Documentación técnica numerada y documentos entregados |
 | `CONTRIBUTING.md`, `CHANGELOG.md` | Flujo de trabajo del equipo e historial de versiones |
-| `MANIFIESTO_SHA256.json` | Huella de cada archivo del paquete entregado en DreamShaper (versión 1.3) |
+| `MANIFIESTO_SHA256.json` | Huella de cada archivo del paquete 1.3 entregado en DreamShaper en la Unidad 3; no incluye los archivos de documentación agregados después |
 
 ## 6. Documentación
 
 1. [Arquitectura y datos](docs/01-arquitectura-y-datos.md)
 2. [Seguridad del código](docs/02-seguridad.md)
 3. [Pruebas y resultados](docs/03-pruebas-y-resultados.md)
-4. [Correspondencia con la rúbrica](docs/04-rubrica.md)
+4. [Correspondencia con la rúbrica de la Unidad 3](docs/04-rubrica.md)
 5. [Verificación del paquete](docs/05-verificacion.md)
+6. [Sesión de usabilidad con personas](docs/06-sesion-usabilidad.md)
+7. [Evaluación heurística de la interfaz](docs/07-evaluacion-heuristica.md)
+8. [Plan de mantención](docs/08-plan-de-mantencion.md)
+9. [Correspondencia con la rúbrica de la Unidad 4](docs/09-rubrica-unidad4.md)
 
-Los documentos de la entrega están en `docs/`: la propuesta de asesoría (`Propuesta_asesoria_NUAM_Grupo4.docx`) y el informe de pruebas extendido (`Informe_pruebas_NUAM_Grupo4_extendido.docx`).
+Los documentos de la entrega están en `docs/`. De la Unidad 3: la propuesta de asesoría (`Propuesta_asesoria_NUAM_Grupo4.docx`) y el informe de pruebas extendido (`Informe_pruebas_NUAM_Grupo4_extendido.docx`). De la Unidad 4: el documento final (`Documento_final_NUAM_Grupo4.docx`) y la presentación (`Presentacion_NUAM_Grupo4.pptx`).
 
 ## 7. Alcance y pendientes
 
