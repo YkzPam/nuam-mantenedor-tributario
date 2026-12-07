@@ -8,7 +8,7 @@ El paquete entregado en DreamShaper en la Unidad 3 es `NUAM_Unidad_3_Implementac
 Get-FileHash .\app.py -Algorithm SHA256
 ```
 
-El ZIP contiene los archivos del repositorio en el commit `1a23366` (20 de noviembre de 2026), salvo los dos documentos `.docx` de la Unidad 3, que se entregaron por separado en DreamShaper. La documentación agregada después para la Unidad 4 (`docs/08-plan-de-mantencion.md`, `docs/09-rubrica-unidad4.md`, el documento final, la presentación, `evidencias/plan_consulta_20261205` y las actualizaciones de `README.md`, `CHANGELOG.md`, `evidencias/LEEME.md` y esta sección) no forma parte del paquete ni del manifiesto, y no modifica el código.
+El ZIP contiene los archivos del repositorio en el commit `1a23366` (20 de noviembre de 2026), salvo los dos documentos `.docx` de la Unidad 3, que se entregaron por separado en DreamShaper. La documentación agregada después para la Unidad 4 (`docs/08-plan-de-mantencion.md`, `docs/09-rubrica-unidad4.md`, el documento final, la presentación, `evidencias/plan_consulta_20261205`, `evidencias/ensayo_demo_20261207` y las actualizaciones de `README.md`, `CHANGELOG.md`, `evidencias/LEEME.md` y esta sección) no forma parte del paquete ni del manifiesto, y no modifica el código.
 
 ## 5.2 Pruebas
 
