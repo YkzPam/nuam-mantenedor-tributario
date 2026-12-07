@@ -23,8 +23,16 @@ x = op.delete(f'/api/ratings/{rid}', json=dict(version=d2['version']), headers=h
 ok('4 ya no aparece', op.get('/api/ratings?q=INS-BETA').json['total'] == 0)
 def prev(c, f, kind='montos'):
     return c.post('/api/batches/preview', data={'broker': str(brokers['CORR-A']), 'kind': kind, 'file': (io.BytesIO((R / 'ejemplos' / f).read_bytes()), f)}, headers=h(c))
-p = prev(op, '03_campos_incompletos.csv'); ok('5 carga con errores rechazada', p.json['can_confirm'] is False and p.json['invalid'] >= 1, {k: p.json.get(k) for k in ('total', 'valid', 'invalid')})
-p = prev(op, '01_montos_valido.csv'); ok('6 previsualizar válida', p.json['can_confirm'] is True, {k: p.json.get(k) for k in ('total', 'valid', 'invalid')})
+def ejemplo(c, invalido):
+    # Mismo contenido que generan los botones «Probar ejemplo con errores» y «Probar ejemplo válido» (static/app.js, uploadExample)
+    import time
+    fila = ','.join(['SCL', '2026-10', 'INS-CARGA-%d' % int(time.time() * 1000), 'Tributaria general', 'monto', '250', '1000', '', '0'])
+    contenido = 'market,period,instrument,rating,mode,amount,base,factor,registered\n' + fila + '\n'
+    if invalido: contenido += fila + '\n' + 'SCL,2026-99,INS-ERROR,Tributaria general,monto,-1,0,2,0\n'
+    nombre = 'ejemplo-errores.csv' if invalido else 'ejemplo-valido.csv'
+    return c.post('/api/batches/preview', data={'broker': str(brokers['CORR-A']), 'kind': 'montos', 'file': (io.BytesIO(contenido.encode()), nombre)}, headers=h(c))
+p = ejemplo(op, True); ok('5 ejemplo con errores rechazado', p.json['can_confirm'] is False and p.json['invalid'] == 2, {k: p.json.get(k) for k in ('total', 'valid', 'invalid')})
+p = ejemplo(op, False); ok('6 ejemplo válido previsualizado', p.json['can_confirm'] is True, {k: p.json.get(k) for k in ('total', 'valid', 'invalid')})
 c = op.post(f"/api/batches/{p.json['id']}/confirm", json={}, headers=h(op)); ok('6 confirmar', c.status_code == 200, c.json)
 ob = client('operador_b'); ok('7 operador_b no ve INS-ALFA', ob.get('/api/ratings?q=INS-ALFA').json['total'] == 0)
 sp = client('supervisor'); ins = sp.get('/api/instruments'); ok('8 catálogo', ins.status_code == 200, len(ins.json.get('items', [])))
