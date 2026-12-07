@@ -1,0 +1,18 @@
+OK    1 consulta operador_a ['CORR-A']
+OK    2 crear INS-BETA {'id': 4, 'ok': True}
+OK    2 factor 0.300000
+OK    3 modificar (200, '0.350000', 2)
+OK    4 desactivar 200
+OK    4 ya no aparece 
+OK    5 carga con errores rechazada {'total': 1, 'valid': 0, 'invalid': 1}
+OK    6 previsualizar válida {'total': 2, 'valid': 2, 'invalid': 0}
+OK    6 confirmar {'idempotent': False, 'inserted': 2, 'ok': True, 'replaced': 0}
+OK    7 operador_b no ve INS-ALFA 
+OK    8 catálogo 8
+OK    9 previsualizar Bolsa {'total': 1, 'valid': 1, 'invalid': 0, 'replacements': 1}
+OK    9 confirmar Bolsa {'idempotent': False, 'inserted': 1, 'ok': True, 'replaced': 1}
+OK    9 INS-ALFA ahora Bolsa [('bolsa', '0.300000')]
+OK    10 bitácora íntegra (14, ['confirmar', 'crear', 'inactivar', 'modificar', 'prevalidar', 'prioridad_bolsa'])
+OK    11 admin ve usuarios 
+OK    11 admin sin calificaciones 403
+ENSAYO COMPLETO SIN ERRORES

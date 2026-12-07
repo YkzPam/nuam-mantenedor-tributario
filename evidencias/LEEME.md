@@ -20,6 +20,7 @@ Ejecuciones del 11 y 12 de noviembre de 2026 (hora de Chile; los nombres de carp
 | `ejecucion_completa_20261114_153652_447706` | Versión 1.2.4 dentro de la imagen Docker 1.2.4, Python 3.12.16: 90 de 90, con W21 y W22 |
 | `ejecucion_completa_20261118_194433_000954` | Versión 1.3 en Linux, Python 3.13: 91 de 91, con W23 |
 | `ejecucion_completa_20261118_194527_662626` | Versión 1.3 dentro de la imagen Docker 1.3, Python 3.12.16: 91 de 91 |
+| `ensayo_demo_20261207` | Unidad 4, código de la versión 1.3 sin cambios: ensayo automático de los once pasos de la demostración grabada, con 17 comprobaciones aprobadas (`NOTA.md`) |
 | `plan_consulta_20261205` | Unidad 4, código de la versión 1.3 sin cambios: plan de consulta de SQLite y tiempos de la búsqueda con y sin índices sobre 100.000 filas de prueba; incluye el script y su resultado (`NOTA.md`) |
 | `chrome_v13_20261118` | Recorrido de la versión 1.3 con Chrome sin cabeza con los cuatro usuarios: textos de pantalla sin rótulos de demostración, flujo completo y bitácora íntegra; 12 capturas y el script usado |
 | `usabilidad_simulada_20261114` | Versión 1.2.3: sesión de usabilidad **simulada** con tres perfiles ficticios, autorizada por el docente por falta de participantes; 14 de 15 tareas sin ayuda |

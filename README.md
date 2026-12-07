@@ -57,7 +57,7 @@ Los resultados del 11 de noviembre de 2026 y su explicación están en [docs/03-
 | `ejemplos/` | Siete CSV de prueba: dos válidos, tres con errores, uno de Bolsa y uno rechazado por el catálogo |
 | `wsgi.py`, `requirements-servidor.txt`, `Dockerfile` | Ejecución opcional con Waitress, directa o en contenedor; la imagen se verificó el 13 de noviembre |
 | `preparar.cmd`, `iniciar.cmd`, `verificar.cmd` | Accesos para Windows |
-| `evidencias/` | Informes de las ejecuciones de las versiones 1.1 a 1.3 y la medición del plan de consulta de la Unidad 4 |
+| `evidencias/` | Informes de las ejecuciones de las versiones 1.1 a 1.3, y de la Unidad 4 la medición del plan de consulta y el ensayo de la demostración |
 | `docs/` | Documentación técnica numerada y documentos entregados |
 | `CONTRIBUTING.md`, `CHANGELOG.md` | Flujo de trabajo del equipo e historial de versiones |
 | `MANIFIESTO_SHA256.json` | Huella de cada archivo del paquete 1.3 entregado en DreamShaper en la Unidad 3; no incluye los archivos de documentación agregados después |
