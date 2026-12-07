@@ -14,6 +14,7 @@ def ok(n, cond, info=''): print(('OK   ' if cond else 'FALLA'), n, info); assert
 op = client('operador_a')
 r = op.get('/api/ratings?q=INS-ALFA').json; ok('1 consulta operador_a', r['total'] == 1, [i['corredor'] for i in r['items']])
 brokers = {i['corredor']: i['corredor_id'] for i in r['items']}
+cv = op.post('/api/factor/preview', json=dict(amount='250', base='1000'), headers=h(op)); ok('2 conversión de montos', cv.status_code == 200 and cv.json['factor'] == '0.250000' and cv.json['rule'] == 'CONV-1', cv.json)
 b = op.post('/api/ratings', json=dict(broker=brokers['CORR-A'], market='SCL', period='2026-10', instrument='INS-BETA', rating='Tributaria general', registered='1', mode='monto', amount='300', base='1000'), headers=h(op))
 ok('2 crear INS-BETA', b.status_code == 201, b.json); rid = b.json['id']
 d = op.get(f'/api/ratings/{rid}').json['item']; ok('2 factor', d['factor'] == '0.300000', d['factor'])

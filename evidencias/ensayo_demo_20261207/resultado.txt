@@ -1,4 +1,5 @@
 OK    1 consulta operador_a ['CORR-A']
+OK    2 conversión de montos {'approved': False, 'factor': '0.250000', 'rule': 'CONV-1'}
 OK    2 crear INS-BETA {'id': 4, 'ok': True}
 OK    2 factor 0.300000
 OK    3 modificar (200, '0.350000', 2)

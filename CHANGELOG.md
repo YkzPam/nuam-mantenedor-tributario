@@ -30,7 +30,7 @@ Documentación de la Unidad 4 (6 de diciembre de 2026, sin cambios en el código
 - El prototipo se presenta con el nombre MCT. Se agregan el documento final (`docs/Documento_final_NUAM_Grupo4.docx`) y la presentación grabada por los tres integrantes (`docs/Presentacion_NUAM_Grupo4.pptx`).
 - `docs/08-plan-de-mantencion.md` resume el plan de mantención del documento final, y `docs/09-rubrica-unidad4.md` relaciona la rúbrica de la Unidad 4 con la evidencia.
 - `evidencias/plan_consulta_20261205` registra el plan de consulta de SQLite y los tiempos de la búsqueda con y sin índices.
-- `evidencias/ensayo_demo_20261207` ensaya los once pasos de la demostración grabada (17 comprobaciones aprobadas), y el documento final agrega la sección 3.5 sobre viabilidad.
+- `evidencias/ensayo_demo_20261207` ensaya los once pasos de la demostración grabada (18 comprobaciones aprobadas), y el documento final agrega la sección 3.5 sobre viabilidad.
 - `docs/05-verificacion.md` corrige el nombre del paquete entregado (`NUAM_Unidad_3_Implementacion_v1.3.zip`) y la versión con que lo compara el manifiesto (1.2.4).
 - `MANIFIESTO_SHA256.json` no cambia: describe el paquete 1.3 entregado en DreamShaper. La revisión de dependencias con `pip-audit` del 6 de diciembre no encontró vulnerabilidades conocidas.
 
