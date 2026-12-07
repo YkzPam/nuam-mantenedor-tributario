@@ -28,6 +28,8 @@ Cubre el código de la aplicación, las bases SQLite y TinyDB (o sus equivalente
 
 El trabajo técnico suma 78 horas al mes, sin contar a los usuarios clave. Cada cambio lo revisa una persona distinta de quien lo programó.
 
+Los recursos técnicos son el repositorio en GitHub con GitHub Actions, un ambiente de pruebas separado del productivo, la imagen Docker versionada, un servicio de respaldo fuera del servidor, el registro operativo con la verificación de la bitácora y un registro de solicitudes de mantención. El ambiente de pruebas y el servicio de respaldo los debe disponer NUAM.
+
 ## 8.4 Frecuencias
 
 | Frecuencia | Actividad |
@@ -38,6 +40,8 @@ El trabajo técnico suma 78 horas al mes, sin contar a los usuarios clave. Cada 
 | Trimestral | Prueba de estrés con 100 clientes, revisión de perfiles y corredores, y revisión con NUAM de las reglas pendientes |
 | Semestral | Evaluación heurística, prueba con usuarios y revisión frente al OWASP Top 10 vigente |
 | Anual | Versión de Python y bibliotecas principales; revisión del plan y de la arquitectura de datos |
+
+La optimización también tiene calendario: cada trimestre, junto con la prueba de estrés, se repite la medición del plan de consulta ([evidencias/plan_consulta_20261205](../evidencias/plan_consulta_20261205/NOTA.md)) y se compara el percentil 95 del guardado con la medición anterior. Se propone que una consulta que recorra la tabla completa, o un guardado que empeore más de un 20 %, entre como mantención perfectiva de prioridad alta.
 
 Python 3.12 solo recibe correcciones de seguridad y su soporte termina en octubre de 2028, así que la migración a 3.13 o 3.14 debería hacerse durante 2027, con la suite completa como criterio de aceptación.
 
